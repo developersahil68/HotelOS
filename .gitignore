@@ -1,0 +1,19 @@
+# Dependency directory
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# Environment variables
+.env
+.env.local
+
+# Supabase specific
+supabase/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
